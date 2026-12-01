@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/soft_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ WattWise"
+            android:textColor="@color/green_primary"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Calculator"
+            android:textColor="@color/grey_text"
+            android:textSize="15sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Calculator Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Your Bill"
+            android:textColor="@color/green_dark"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Month -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Month"
+            android:textColor="@color/green_dark"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:entries="@array/months"
+            android:spinnerMode="dropdown"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Electricity Units -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Usage (kWh)"
+            android:textColor="@color/green_dark"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etUnits"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter units (1 - 1000)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Rebate -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate Percentage"
+            android:textColor="@color/green_dark"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="@color/green_primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <SeekBar
+            android:id="@+id/seekBarRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="5"
+            android:progress="0"
+            android:progressTint="@color/green_primary"
+            android:thumbTint="@color/energy_yellow"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Calculate Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CALCULATE BILL"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary" />
+
+        <!-- Results -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculation Result"
+            android:textColor="@color/green_dark"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvTotalCharges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges: RM 0.00"
+            android:textColor="@color/green_dark"
+            android:textSize="17sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/tvFinalCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost: RM 0.00"
+            android:textColor="@color/green_primary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:padding="12dp" />
+
+        <!-- Navigation Buttons -->
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VIEW BILL HISTORY"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary" />
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT WATTWISE"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary" />
+
+    </LinearLayout>
+</ScrollView>
